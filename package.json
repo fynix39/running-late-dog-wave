@@ -1,0 +1,1 @@
+{"description":"One-line excuse for running late: a dog waved from a bus window.","license":"MIT","main":"main.ts","name":"running-late-dog-wave","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
